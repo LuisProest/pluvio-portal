@@ -1,17 +1,12 @@
 {
- "versao": "1.4",
- "codigo": 5,
- "data": "2026-10-27",
- "tamanho": 5996445,
- "sha256": "021832543c93e4a24294dc441d752f573b25457e56f27a0b63593a9eff49f8ff",
+ "versao": "1.5",
+ "codigo": 6,
+ "data": "2026-12-04",
+ "tamanho": 5996840,
+ "sha256": "518b07206af4cc3492843e77aed928009f003ed367b964b9acff5124530e64d0",
  "apk": "https://pluvio.tec.br/downloads/Pluvio.apk",
  "ios": "https://apps.apple.com/br/app/pluvio/id6794917631",
  "novidades": [
-  "Ler planilha antiga: fotografe ou escolha a planilha de chuva (impressa, preenchida à mão ou PDF) e o app lê os valores para você conferir antes de guardar.",
-  "Relatórios com vários pluviômetros: cada coluna vai para o pluviômetro que você escolher (ou para um novo).",
-  "Planilhas Excel e CSV são lidas direto no celular, sem internet.",
-  "Planilha em branco para imprimir, no layout que o app lê com mais precisão.",
-  "Exportar planilha e backup agora abre a folha de compartilhar no celular (Arquivos, e-mail, mensagens).",
-  "Modo escuro: o nome da fazenda no topo e os avisos azuis ficaram legíveis."
+  "Se a nuvem não aceitar uma alteração, o que você digitou continua no aparelho e é enviado de novo depois. Antes, uma propriedade nova podia sumir logo após ser salva."
  ]
 }
