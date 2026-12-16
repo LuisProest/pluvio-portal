@@ -1,14 +1,18 @@
 {
- "versao": "1.6",
- "codigo": 7,
+ "versao": "1.7",
+ "codigo": 8,
  "data": "2026-12-16",
- "tamanho": 5995619,
- "sha256": "3f6b41aaf13eb6ec9f1ba8299ee46a7c10351c0d0778548635de627d2245c32a",
+ "tamanho": 5998212,
+ "sha256": "f7baa0039065fd3ecf692f653d9c0952f6fe6dd296cc83bb175630b279323dad",
  "apk": "https://pluvio.tec.br/downloads/Pluvio.apk",
  "ios": "https://apps.apple.com/br/app/pluvio/id6794917631",
  "novidades": [
-  "O lançamento agora abre na data de ontem. É o padrão no campo: a leitura das 7h da manhã vale para a chuva do dia anterior. Antes o botão oferecia a data de hoje.",
-  "Se você escolher a data de hoje, o app lembra que a leitura das 7h é lançada com a data de ontem.",
-  "No dia 1º, a tela inicial mostra o mês que acabou de fechar, porque a leitura da manhã ainda é dele."
+  "Somar ou substituir: quando o dia já tem chuva lançada, o app pergunta antes de salvar. Assim a leitura da manhã não apaga a da tarde anterior.",
+  "Sem chuva também pergunta antes de apagar um valor que já estava no dia.",
+  "Ao abrir um dia já lançado, o app mostra quanto ele tem e o teclado começa vazio.",
+  "No calendário, o dia do lançamento (ontem) tem borda laranja e o dia atual traz escrito hoje. Um botão logo abaixo mostra as duas datas e já abre o lançamento de ontem.",
+  "O dia de hoje não recebe mais lançamento: ele só fecha com a leitura da manhã seguinte. Se você tocar nele, o app explica e leva para ontem.",
+  "A leitura recomendada é entre 7h e 9h da manhã, com a data do dia anterior.",
+  "A tela de lançamento agora cabe melhor em celulares pequenos."
  ]
 }
