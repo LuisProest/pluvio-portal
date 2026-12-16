@@ -90,6 +90,25 @@ li{margin:5px 0}
 .galeria p{font-size:14.5px;color:var(--ink2);margin:0}
 @media (max-width:860px){ .galeria{grid-template-columns:repeat(2,1fr)} }
 
+/* data da leitura */
+.regra{border:2px solid var(--rain)}
+.regra .frase{font-size:21px;line-height:1.35;margin:0 0 6px}
+h2[id]{scroll-margin-top:84px}
+@media (max-width:760px){h2[id]{scroll-margin-top:124px}}
+.folhas{display:flex;align-items:stretch;justify-content:center;gap:18px;margin:16px 0}
+.folha{flex:0 1 200px;text-align:center;border:1.5px solid var(--line2);border-radius:16px;padding:12px 8px;color:var(--ink2);font-size:15px}
+.folha span{display:block}
+.folha b{display:block;font-size:clamp(28px,8.5vw,46px);line-height:1.25;white-space:nowrap;color:var(--ink)}
+.folha.certa{background:#1E73B8;border-color:#1E73B8;color:#fff}
+.folha.certa b{color:#fff}
+.seta{align-self:center;font-size:34px;color:var(--ink2);flex:none}
+.regua{margin:16px 0 22px}
+.regua .barra{background:#1E73B8;color:#fff;border-radius:12px;padding:16px 10px;text-align:center}
+.marcas{position:relative;display:flex;justify-content:space-between;font-size:14.5px;line-height:1.35;color:var(--ink2);margin-top:8px}
+.marcas span:last-child{text-align:right}
+.marcas .meia{position:absolute;left:70.8%;transform:translateX(-50%);color:var(--ink2)}
+.marcas .meia::before{content:"";position:absolute;left:50%;top:-8px;height:8px;border-left:2px solid var(--ink2)}
+
 /* dúvidas */
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 16px}
 summary{cursor:pointer;font-weight:650;padding:14px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}

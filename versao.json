@@ -1,12 +1,14 @@
 {
- "versao": "1.5",
- "codigo": 6,
- "data": "2026-12-04",
- "tamanho": 5996840,
- "sha256": "518b07206af4cc3492843e77aed928009f003ed367b964b9acff5124530e64d0",
+ "versao": "1.6",
+ "codigo": 7,
+ "data": "2026-12-16",
+ "tamanho": 5995619,
+ "sha256": "3f6b41aaf13eb6ec9f1ba8299ee46a7c10351c0d0778548635de627d2245c32a",
  "apk": "https://pluvio.tec.br/downloads/Pluvio.apk",
  "ios": "https://apps.apple.com/br/app/pluvio/id6794917631",
  "novidades": [
-  "Se a nuvem não aceitar uma alteração, o que você digitou continua no aparelho e é enviado de novo depois. Antes, uma propriedade nova podia sumir logo após ser salva."
+  "O lançamento agora abre na data de ontem. É o padrão no campo: a leitura das 7h da manhã vale para a chuva do dia anterior. Antes o botão oferecia a data de hoje.",
+  "Se você escolher a data de hoje, o app lembra que a leitura das 7h é lançada com a data de ontem.",
+  "No dia 1º, a tela inicial mostra o mês que acabou de fechar, porque a leitura da manhã ainda é dele."
  ]
 }

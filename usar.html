@@ -5,7 +5,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#1E73B8">
 <link rel="icon" href="img/favicon.png"><link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<link rel="stylesheet" href="estilo.css?v=6ad7abf7">
+<link rel="stylesheet" href="estilo.css?v=5090fef0">
 </head><body>
 <header class="topo"><div class="in"><a class="marca" href="index.html"><img src="img/icone-192.png" alt=""><div><b>Pluvio</b><span>por Proest</span></div></a><nav aria-label="Páginas"><a href="index.html">Início</a><a href="instalar.html">Instalar</a><a href="usar.html" aria-current="page">Como usar</a><a href="colaboradores.html">Colaboradores</a><a href="duvidas.html">Dúvidas</a><a href="novidades.html">Novidades</a><a href="suporte.html">Suporte</a></nav></div></header>
 <main>
@@ -18,7 +18,7 @@
       <p>No alto aparece a <strong>fazenda e o pluviômetro</strong> em uso. Toque no nome para trocar.</p>
       <ul>
         <li><strong>Chuva acumulada no mês</strong> e quantos dias choveu.</li>
-        <li><strong>Lançar chuva de hoje</strong>: o caminho mais rápido.</li>
+        <li><strong>Lançar chuva de ontem</strong>: o caminho mais rápido. É a leitura das 7h de hoje.</li>
         <li><strong>Abrir calendário</strong>: para lançar ou corrigir qualquer dia.</li>
         <li>Embaixo, o <strong>total do ano</strong> e os <strong>dias com chuva</strong>.</li>
       </ul>
@@ -26,11 +26,49 @@
     <figure><img src="img/tela-inicio.webp" alt="Tela inicial do Pluvio" loading="lazy"><figcaption>Tela inicial</figcaption></figure>
   </div>
 
+  <h2 id="data">Qual data lançar: sempre a de ontem</h2>
+  <div class="card regra">
+    <p class="frase">Leu o pluviômetro às <strong>7h da manhã</strong>? Lance com a <strong>data do dia anterior</strong>.</p>
+    <div class="folhas">
+      <div class="folha"><span>Leu às 7h do</span><b>dia 16</b><span>quarta-feira</span></div>
+      <div class="seta" aria-hidden="true">→</div>
+      <div class="folha certa"><span>Lance no</span><b>dia 15</b><span>terça-feira</span></div>
+    </div>
+    <p>A data do lançamento é sempre a do <strong>dia anterior à leitura</strong>, nunca a do dia em que você leu. Esse é o padrão no campo.</p>
+  </div>
+
+  <h3>Por que o dia anterior?</h3>
+  <p>A água que está no pluviômetro às 7h foi juntada nas últimas 24 horas. A maior parte desse tempo é do dia anterior, por isso a chuva leva a data dele.</p>
+  <div class="regua" role="img" aria-label="Das 7h do dia 15 até as 7h do dia 16, toda a chuva é do dia 15.">
+    <div class="barra">Tudo o que cair aqui é chuva do <b>dia 15</b></div>
+    <div class="marcas"><span><b>7h</b><br>dia 15<br>esvaziou</span><span class="meia"><b>meia-noite</b></span><span><b>7h</b><br>dia 16<br>leu</span></div>
+  </div>
+
+  <h3>Exemplos</h3>
+  <div class="card">
+    <table class="exemplos">
+      <tr><th>Quando choveu</th><th>Quando você leu</th><th>Data para lançar</th></tr>
+      <tr><td>Terça, dia 15, à tarde</td><td>Quarta, dia 16, às 7h</td><td><strong>Dia 15</strong></td></tr>
+      <tr><td>Quarta, dia 16, <strong>às 3h da madrugada</strong></td><td>Quarta, dia 16, às 7h</td><td><strong>Dia 15</strong></td></tr>
+      <tr><td>Quarta, dia 16, às 10h (depois da leitura)</td><td>Quinta, dia 17, às 7h</td><td><strong>Dia 16</strong></td></tr>
+      <tr><td>31 de dezembro, à noite</td><td>1º de janeiro, às 7h</td><td><strong>31 de dezembro</strong></td></tr>
+    </table>
+  </div>
+  <div class="alerta"><strong>Choveu de madrugada, antes das 7h?</strong> Também é do dia anterior. O dia da chuva começa às 7h e só termina às 7h da manhã seguinte.</div>
+
+  <h3>No aplicativo</h3>
+  <ul>
+    <li><strong>Digitou no mesmo dia da leitura</strong>, de manhã ou à noite: não mexa na data. O app já abre em <strong>ontem</strong>.</li>
+    <li><strong>Só vai digitar no dia seguinte?</strong> Toque uma vez na seta <strong>‹</strong> para voltar mais um dia. Vale sempre o dia anterior ao da <strong>leitura</strong>.</li>
+    <li><strong>Lançou no dia errado?</strong> Abra o dia errado no calendário e toque em <strong>☀ Sem chuva</strong>, se naquele dia não choveu. Depois lance o valor no dia certo.</li>
+  </ul>
+  <p class="muted">O app abre em ontem a partir da versão 1.6. Nas anteriores ele abre em hoje: toque uma vez na seta ‹ antes de digitar, ou atualize o aplicativo. A versão aparece no rodapé do Menu.</p>
+
   <h2 id="lancar">Lançar a chuva</h2>
   <div class="tela">
     <div>
       <ol class="passos">
-        <li>Toque em <strong>＋</strong> (ou em <strong>Lançar chuva de hoje</strong>).</li>
+        <li>Toque em <strong>＋</strong> (ou em <strong>Lançar chuva de ontem</strong>). A data já vem no <strong>dia anterior</strong>.</li>
         <li>Digite os <strong>milímetros</strong>. Use a vírgula para meio milímetro (ex.: 12,5).</li>
         <li>Toque em <strong>✓ Salvar</strong>.</li>
       </ol>
@@ -39,6 +77,7 @@
         <li><strong>☀ Sem chuva</strong> grava 0 mm: use quando quiser deixar claro que leu o pluviômetro e não choveu.</li>
         <li>Errou? Abra o mesmo dia e digite o valor certo. O novo substitui o anterior.</li>
       </ul>
+      <div class="dica"><strong>A data é sempre a de ontem.</strong> A leitura das 7h do dia 16 é a chuva do dia 15. <a href="#data">Veja a explicação com exemplos</a>.</div>
       <div class="dica"><strong>Só precisa lançar os dias em que choveu.</strong> Dia sem lançamento fica em branco e não conta como zero.</div>
     </div>
     <figure><img src="img/tela-teclado.webp" alt="Teclado para lançar a chuva" loading="lazy"><figcaption>Lançamento</figcaption></figure>
@@ -134,6 +173,6 @@
     <figure><img src="img/tela-menu.webp" alt="Menu do Pluvio" loading="lazy"><figcaption>Menu</figcaption></figure>
   </div>
 </main>
-<footer class="rodape"><div class="in"><span>© 2026 Proest Tecnologias Integradas · Pluvio 1.5</span><span><a href="privacidade.html">Privacidade</a> · <a href="suporte.html">Suporte</a> · <a href="novidades.html">Novidades</a></span></div></footer>
+<footer class="rodape"><div class="in"><span>© 2026 Proest Tecnologias Integradas · Pluvio 1.6</span><span><a href="privacidade.html">Privacidade</a> · <a href="suporte.html">Suporte</a> · <a href="novidades.html">Novidades</a></span></div></footer>
 </body></html>
 
